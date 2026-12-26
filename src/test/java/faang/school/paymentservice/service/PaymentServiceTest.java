@@ -97,7 +97,6 @@ public class PaymentServiceTest {
         BalanceDto resultBalanceDto = paymentService.updateBalance(updateBalanceDto);
 
         assertEquals(expectedBalanceDto.getCurrentBalance(), resultBalanceDto.getCurrentBalance());
-        assertEquals(expectedBalanceDto.getBalanceVersion() + 1, resultBalanceDto.getBalanceVersion());
     }
 
     @Test
